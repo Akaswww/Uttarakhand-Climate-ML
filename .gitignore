@@ -1,0 +1,41 @@
+
+# Python environment
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Raw scientific datasets
+data/raw/
+data/archive/
+
+# Generated and processed datasets
+data/processed/
+data/ml_ready/
+data/reports/
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.h5
+
+# Generated outputs
+outputs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local files
+*.log
